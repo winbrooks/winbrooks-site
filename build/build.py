@@ -161,7 +161,7 @@ def header(root,nav):
 <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
 <nav id="site-nav" aria-label="Main">{nav}</nav>
 </header>'''
-def footer(): return '<footer class="site-footer">© Win Brooks</footer>'
+def footer(): return ''
 def write(path,s):
     os.makedirs(os.path.dirname(path) or '.',exist_ok=True); open(path,'w').write(s)
 def main():

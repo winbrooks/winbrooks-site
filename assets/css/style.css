@@ -43,7 +43,6 @@ figcaption{font-family:'Jost','Futura','Helvetica Neue',sans-serif;font-weight:7
 .gal-grid.fit-fill.asp-standard .lb img{aspect-ratio:4/3;object-fit:cover;width:100%;height:100%}
 .gal-grid img,.gal-grid video{width:100%;height:auto}
 .gal-grid.fit-fit{gap:14px;align-items:center}
-.site-footer{text-align:center;color:#bbb;font-size:12px;letter-spacing:.1em;padding:0 0 40px}
 .notfound{text-align:center;padding-top:80px}
 /* ---- lightbox ---- */
 .lightbox{position:fixed;inset:0;z-index:100;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center}
