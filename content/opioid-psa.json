@@ -1,0 +1,40 @@
+{
+ "slug": "opioid-psa",
+ "title": "Opioid PSA CT",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/569032719",
+   "title": "&amp;#039;The Other Epidemic&amp;#039; OPIATE PSA",
+   "ratio": 56.25
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">A self funded, deeply personal film made as a donation. The opioid epidemic has swept our nation, preying on people regardless of status or background. The transition from injury to addiction to overdose is a tragically common narrative in modern American society. It is an issue that has gotten worse since the pandemic.</p><p class=\"\" style=\"white-space:pre-wrap;\">Filmed as a single unbroken shot with a probe lens, the extreme low angle allows towering pill bottles  to illustrate the immense power&nbsp;opioids&nbsp;have over the lives of the addicted.</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Featured on </em><a href=\"https://shots.net/news/view/rock-bottom-isnt-hard-to-find\"><em>Shots</em></a><em>.</em></p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Directed and Edited by: Win Brooks</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604543151059-MMAN2I572Y6KBGE1TBED/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604543308553-OW4ZK7QH8K0BM5ZSOJYW/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604543003878-WS22PSFGQNBX0IFT1OHK/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

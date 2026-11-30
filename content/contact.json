@@ -1,0 +1,72 @@
+{
+ "slug": "contact",
+ "title": "Contact",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\"><strong>Contact:</strong><br>edwin.d.brooks@gmail.com<br>+1 (443) 605 8477</p><p class=\"\" style=\"white-space:pre-wrap;\"><strong>Press:</strong></p>"
+  },
+  {
+   "type": "gallery",
+   "design": "grid",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1683247417215-WM0WPCTQ6VLCO2NV75EL/image-asset.jpeg",
+     "alt": "",
+     "href": "https://shots.net/news/view/win-brooks-rides-a-wave",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1687448887121-UVEWITYFK9U7AHS3HPYG/image-asset.png",
+     "alt": "",
+     "href": "https://reel360.com/article/win-brooks-satirical-surfing-sucks-for-lost/",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1626219901081-Z3IYT1KJYV3643YIU59Z/image-asset.png",
+     "alt": "",
+     "href": "https://shots.net/news/view/win-brooks-winning-soccer-spot",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1627920290678-M3K87RQOYW13RUGJLNB3/Opioid+ShootWire.png",
+     "alt": "",
+     "href": "https://shots.net/news/view/rock-bottom-isnt-hard-to-find",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1634226810286-VK8SJ0SG45UFYFVXU17G/image-asset.png",
+     "alt": "",
+     "href": "https://www.shinyawards.com/featured-directors",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1698203734064-HVF5L61TXYZ865L9S3IB/image-asset.jpeg",
+     "alt": "",
+     "href": "https://canvasrebel.com/meet-win-brooks/",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1626220725090-FBG63L4RNVRG6S09K0KJ/ShoutOutLA+.png",
+     "alt": "",
+     "href": "https://shoutoutla.com/meet-win-brooks-film-director-entrepreneur/",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1634227599574-TNG3P2BNFMMTUGTOF22D/image-asset.png",
+     "alt": "",
+     "href": "https://www.shootonline.com/node/89206",
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1626221351042-ON0OOYPPTRLS8SWVCCBT/SFC+ShootWire.png",
+     "alt": "",
+     "href": "https://www.shootonline.com/spw/filmmaker-win-brooks-kicks-soccer-brand-streetfc-high-gear",
+     "caption": ""
+    }
+   ],
+   "per_row": 3,
+   "aspect": "standard"
+  }
+ ]
+}

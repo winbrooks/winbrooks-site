@@ -1,0 +1,84 @@
+{
+ "slug": "home",
+ "title": "WIN BROOKS",
+ "blocks": [
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1733903031934-B5GTIEADB74C18IAEKOT/image-asset.gif",
+     "alt": "'We're Back.' for STREET FC",
+     "href": "https://WWW.WINBROOKS.ORG/street-fc-were-back",
+     "caption": "'We're Back.' for STREET FC"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1683309087639-64CRPDE87OZKRL77720K/image-asset.gif",
+     "alt": "'Surfing Sucks.' for ...LOST SURFBOARDS",
+     "href": "https://www.winbrooks.com/dont-start",
+     "caption": "'Surfing Sucks.' for ...LOST SURFBOARDS"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724070615488-M66LDGF6YBA7SS4FIFQA/Site+Cover+copy.jpg",
+     "alt": "'Manus ll'  STRAIGHT 8 WINNER (Cannes 2024 Premiere)",
+     "href": "https://winbrooks.com/manus",
+     "caption": "'Manus ll' STRAIGHT 8 WINNER (Cannes 2024 Premiere)"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724084710613-JJY0FBQZG34NWTNQSWMM/image-asset.gif",
+     "alt": "'Limelight' for SPRITE",
+     "href": "https://www.winbrooks.com/sprite",
+     "caption": "'Limelight' for SPRITE"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1733899609323-L9SBITMEYAEFNCX8EI3H/image-asset.gif",
+     "alt": "'North Star.' for MAYVEN",
+     "href": null,
+     "caption": "'North Star.' for MAYVEN"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1638549386380-SA3EM65LXFEGJAARZ580/16x9+Cover+with+Logo.jpg",
+     "alt": "'Distanced.' for CHINOLA",
+     "href": "https://www.winbrooks.org/chinola",
+     "caption": "'Distanced.' for CHINOLA"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604444155439-NJUOK2FP5E0L1K3A9753/Inesitta+-20.jpg",
+     "alt": "'SS/22' for INESITTA",
+     "href": "https://www.winbrooks.org/inesitta",
+     "caption": "'SS/22' for INESITTA"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1646237637240-2DP3PUYFTDD9SXKXAI79/Recent+with+Laurels.jpg",
+     "alt": "Rattenfalle",
+     "href": "https://www.winbrooks.org/rattenfalle",
+     "caption": "Rattenfalle"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604443495103-T2Y7U2R46GGBMECCFIFW/h8j0ujkg.jpg",
+     "alt": "'Hazy Pup' for GOLDEN ROAD BREWING",
+     "href": "https://www.winbrooks.org/hazy-pup",
+     "caption": "'Hazy Pup' for GOLDEN ROAD BREWING"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1646112313396-G47HU0L6C6KA29GIXQMK/Cover.jpg",
+     "alt": "'The Other Epidemic' OPIATE PSA",
+     "href": "https://www.winbrooks.org/opioid-psa",
+     "caption": "'The Other Epidemic' OPIATE PSA"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1611285623655-8TIF6GS97EZDBHID93J1/ss%3A19.jpg",
+     "alt": "'Wanderers.' for FEAR THE COWBOY",
+     "href": "https://www.winbrooks.org/wanderers-ct",
+     "caption": "'Wanderers.' for FEAR THE COWBOY"
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604444098985-H0G5KUSVUHUSWQY6AJ28/Smallpox.jpg",
+     "alt": "'Ask Your Grandparents Why.' (2020) for The College of Physicians of Philadelphia",
+     "href": "https://www.winbrooks.org/vaxx-psa",
+     "caption": "'Ask Your Grandparents Why.' (2020) for The College of Physicians of Philadelphia"
+    }
+   ]
+  }
+ ]
+}

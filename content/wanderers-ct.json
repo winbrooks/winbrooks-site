@@ -1,0 +1,166 @@
+{
+ "slug": "wanderers-ct",
+ "title": "Wanderers CT",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/893182611?h=25e670ce29",
+   "title": "'Wanderers.' - FEAR THE COWBOY - SS/20",
+   "ratio": 52.582
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">Fashion film for American clothing brand, 'Fear The Cowboy.'  A road film that covers the SS/20 photoshoot.</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Directed and Edited by: Win Brooks</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685324342-JYU31LEAUVKGL15AGDR9/Final+Full+Res+Full+Length+Vimeo.00_00_30_00.Still011.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702276171686-TAPQGFW287LNWX04LKI3/Sunset+%28Film%29-9.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271639630-6OWVQWB17VE2LLIXEB5J/Sunset-26.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271623601-K6UBCBUERB2NFQHW16I7/Sunset-22.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685326185-CA86KB0XJTBECP1VFJ2K/Final+Full+Res+Full+Length+Vimeo.00_00_31_03.Still012.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271671702-M3O1B9Q3K2N578WJRDMW/Sunset-11.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702276201935-QEQ1MXQ7ADRI27QLJR8E/Final+Full+Res+Full+Length+Vimeo.00_01_05_01.Still024.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685316625-T1N325DJVCF9TGDHS4ZT/Final+Full+Res+Full+Length+Vimeo.00_00_07_10.Still002.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271681306-M3XXG4Q0KIGEO15T2XBL/Sunset-2.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702276186120-JY50KWHSW8519GSBPAC4/Final+Full+Res+Full+Length+Vimeo.00_01_18_00.Still027.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685321694-EFDROJDGN3T12LC0GY0D/Final+Full+Res+Full+Length+Vimeo.00_00_16_20.Still008.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685321703-CGP4PTGJUIR7G0RTST3U/Final+Full+Res+Full+Length+Vimeo.00_00_18_22.Still009.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271617899-LKJPEMWJJMBG8QVDGNHD/Sunset-20.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685317841-VDM9WOUD7831SWKMDSZ1/Final+Full+Res+Full+Length+Vimeo.00_00_11_03.Still003.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702276212925-C6P00JT24FYG7D8HCTOL/Final+Full+Res+Full+Length+Vimeo.00_01_27_22.Still029.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685332991-379OKRDMGQI13NDH1E6T/Final+Full+Res+Full+Length+Vimeo.00_00_57_04.Still021.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685328343-TIM9M1OF8OY678L5ZCBQ/Final+Full+Res+Full+Length+Vimeo.00_00_45_02.Still017.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685330420-GMHS5HJEEF0WVQ7CNV7L/Final+Full+Res+Full+Length+Vimeo.00_00_51_10.Still018.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685317724-FSGR0WAGZ63S9RMW9ZKH/Final+Full+Res+Full+Length+Vimeo.00_00_11_23.Still004.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685323550-GO126UPZ0M9UWV37XRT4/Final+Full+Res+Full+Length+Vimeo.00_00_23_01.Still010.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1573685316560-CO7DFIKVDSYBR704SF63/Final+Full+Res+Full+Length+Vimeo.00_00_06_08.Still001.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271612072-NC9TM4PVW54FBJHWZWET/Sunset-6.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271639607-PLATZATUUBT2JD5T60EW/Sunset-27.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702271660916-DVUEBTHZJYJD7EXUI5XS/Sunset-14.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

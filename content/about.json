@@ -1,0 +1,24 @@
+{
+ "slug": "about",
+ "title": "About",
+ "blocks": [
+  {
+   "type": "image",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1560787093406-W65JQBL0J02QTEPNFK59/Chimera+Pictures.jpg",
+     "alt": "Chimera Pictures.jpg",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">Chimera Pictures is a boutique production company founded in 2018 by Win Brooks.</p><p class=\"\" style=\"white-space:pre-wrap;\">Win is an award-winning film &amp; music-video director, writer, and visual artist. Born outside Washington DC, now based in Los Angeles, his unique aesthetic has been applied to narrative shorts, music videos, fashion films and commercials.</p>"
+  },
+  {
+   "type": "spacer"
+  }
+ ]
+}

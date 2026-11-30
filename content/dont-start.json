@@ -1,0 +1,124 @@
+{
+ "slug": "dont-start",
+ "title": "Don't Start - ..Lost Surfboards",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/730529735?h=f9cf391090",
+   "title": "MASTER - Test Assembly.mp4",
+   "ratio": 56.338
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">It’s official, “surfing sucks.” Its increasing popularity killed the sport. Surfing sucks bro and you can totally take our word for it.  So just leave those waves to us. </p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Created by: Win Brooks</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Featured on </em><a href=\"https://shots.net/news/view/win-brooks-rides-a-wave\" target=\"_blank\"><em>Shots</em></a><em> and </em><a href=\"https://reel360.com/article/win-brooks-satirical-surfing-sucks-for-lost/\"><em>Reel 360</em></a><em>.</em></p>"
+  },
+  {
+   "type": "gallery",
+   "design": "grid",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1706036314286-ENDMUUTQAQUCELMXSYUF/COVER+WITH+SHOTS.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1679620978578-A3IOCK83W3TPI1CIXTAH/MASTER+-+3-16+Changes.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1644371855917-YOTVL7NFCKWQKKSV0NXL/HYPER+CROWD+2.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1679620960578-2JOF93Y5FPI3GZKBNOU3/MASTER+-+3-16+Changes_1_3.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1679620973460-SH36NDGVA7B35J0ZE5YM/MASTER+-+3-16+Changes_1.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1679620958074-TLL3SQHZ2YXWHVCTJ6RT/MASTER+-+3-16+Changes_1_4.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1643832901428-IU4CIOMDTMTNXV0LA1S7/Zuck+Foil+2.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1648179597939-1AMFG7R92IL2L330VLD8/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1643617070986-4GV4QUATZOTICBAEHRDB/TVs.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1643832085018-DHT7F3YH977VMWN6LBDB/Medina+Final.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1643616422964-J1R72DFKIWBAYZYB1K70/Laird+Blast+off.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1644482695331-X9C1ARW524BWYGP27SBY/Surfing+Sucks+1.1.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1643691835764-1QEN9BVL15GRH6R1WGXS/Cash+Finger+2.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1679620966498-00LFRIQ4R03Z45JL406V/MASTER+-+3-16+Changes_1_5.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1643184490302-A8YQPMLZS8OGUVFGLLCP/Earth+Tripple.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1706036446133-9I646MJGKNPPKUU2QGL8/Surfing+Sucks+Gifs+-+6.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ],
+   "per_row": 2,
+   "aspect": "widescreen"
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+  }
+ ]
+}

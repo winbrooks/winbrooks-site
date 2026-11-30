@@ -1,0 +1,62 @@
+{
+ "slug": "sprite",
+ "title": "Sprite",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/1000321874",
+   "title": "Sprite - Sprite Limelight Season 3 Trailer (Analog VFX)",
+   "ratio": 56.338
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">Analog visual effects elements created for the global trailer for Sprite's “Limelight” series.</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724088492101-V3RUGIQJ2TJG4DHOSIA8/1.-4k-Working-Timeline-Copy-01_18.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724085318100-CIHEPUMLF9AB3KLBIVDB/Globe.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724085319616-3NFLQTAAG0GTTU5X1UKP/Hug.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724085690453-4ZMDOECMDAU05I48K7WB/Birds.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724087889765-TU9ODK2LX66V1KQVY4VT/RF-2.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1724086191696-C4875I43ABJAYVGBGLH2/Record+Flip.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

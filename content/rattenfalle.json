@@ -1,0 +1,134 @@
+{
+ "slug": "rattenfalle",
+ "title": "Rattenfalle",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/371412425&wmode=opaque",
+   "title": "Rattenfalle",
+   "ratio": 75.0
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">\"Rattenfalle\" is a contemporary, silent, black &amp; white film exploring the horrors of modern cuisine and the palatability of revenge.  A dark comedy in German with English subtitles.</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Written, Directed and Edited by: Win Brooks </p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection</em>, DC Independent Film Festival</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection, </em>Chicago Sound of Silent Film</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection</em>, Portland Comedy Film Festival</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection</em>, FilmQuest Film Festival</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection</em>, Fargo Fantastic Film Festival</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection,</em> FlickFair Film Festival</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891804097-4RVAYA4F8O8UQYULFTKR/SUNDANCE+CC+%28Resolve%29.00_00_00_22.Still001.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891813468-UDWF9BCF9LD60AZ0LIX2/SUNDANCE+CC+%28Resolve%29.00_00_09_05.Still003.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572892359935-G7IO9JFPLCJQM9MRV0SS/SUNDANCE+CC+%28Resolve%29.00_00_31_09.Still028.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891837272-CUB8794JZXMHYSVIR9VQ/SUNDANCE+CC+%28Resolve%29.00_00_35_01.Still005.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891846794-2F5ONFJ5TMQE9VYFIWKL/SUNDANCE+CC+%28Resolve%29.00_00_43_19.Still006.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891854246-GGIFAHN6G10CV9V51Y8B/SUNDANCE+CC+%28Resolve%29.00_00_47_07.Still007.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891857303-CWIJERYNDVOY5OINNKKR/SUNDANCE+CC+%28Resolve%29.00_00_54_20.Still010.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891862546-7IL57RDKZ0GH35E1QKFM/SUNDANCE+CC+%28Resolve%29.00_01_21_08.Still011.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891868356-0EC70WW01Z433C38OLAN/SUNDANCE+CC+%28Resolve%29.00_01_39_00.Still012.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891875750-95XM0N9QUNWNXYPWIT6O/SUNDANCE+CC+%28Resolve%29.00_01_51_16.Still013.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891879421-F5T609354PZKMIICUQ3V/SUNDANCE+CC+%28Resolve%29.00_01_54_17.Still014.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891889095-8NDDQL0PO0ZBJ96S4URC/SUNDANCE+CC+%28Resolve%29.00_01_59_18.Still015.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891890941-HR5GQGP409AI5DLRME09/SUNDANCE+CC+%28Resolve%29.00_02_01_16.Still018.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891912427-HV5WFXKCLAWBHJM6WBDZ/SUNDANCE+CC+%28Resolve%29.00_02_33_02.Still021.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891915393-HN3BTQCXX1ALZUJI8TQM/SUNDANCE+CC+%28Resolve%29.00_02_38_12.Still023.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891930076-I4XCAMUG8J6DR4LSV9AC/SUNDANCE+CC+%28Resolve%29.00_02_38_15.Still024.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891928758-4VGMMJGRUIUITNJZCYFM/SUNDANCE+CC+%28Resolve%29.00_03_01_10.Still026.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1572891939731-2VNEKR8CGJUFX5Y1GO08/SUNDANCE+CC+%28Resolve%29.00_03_09_05.Still027.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+  }
+ ]
+}

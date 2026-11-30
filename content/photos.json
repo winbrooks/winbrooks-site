@@ -1,0 +1,438 @@
+{
+ "slug": "photos",
+ "title": "Photography",
+ "blocks": [
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466854739-CKTHWP6IT2KPBKJ7ZSTR/image-asset+%283%29_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697467432206-JME35771T4CLZPG5MAH4/Screenshot+2023-10-16+at+8.41.00+AM_Border.png",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466852827-SQ5R62CYY733O9ZEHTAO/%28WEB%29%2BFW%2B-%2B-1_Border.png",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466858238-S0C8I0W3X3XHKEMLDL1S/Overcoat_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435611214-9OLREC1FPJE5KRGL3C4Q/IMG_1016_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466859159-8ZY807U6JRXZ802EEHCJ/The%2BWindows-2_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435603946-1MHTH0JZE3ZAFFTDBWPE/IMG_0386_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466852069-5GFHNPTV7VITS9U9GSOH/Baker%2BTiff_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054693569-AFSVXZNMX5OM7QKMZ6W9/IMG_1417_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435609222-OH02LNBID059XLH847J5/IMG_0867_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054860594-3W24W5PD03YH0YWGTIZT/IMG_1471_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435610301-GP0O3JFPV9NMJL12MXZ1/IMG_0906_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054860695-98RVHE2PR5RU804IXRGM/IMG_1457_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435613793-XEFTBL1I2WCEWKVJ8VH5/IMG_1400_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435598505-9XXWFQJCG7U2IKJDNOL2/IMG_0045_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435600501-KBM4QGOY5WW5B0RRGMB7/IMG_0089_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435613338-G9S05558XG3J5DBBNDO5/IMG_1376_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466857134-F597WSBX953Y7QOSJT64/image-asset_Border.png",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435612817-3NKZON25N6AJ05SWCR9K/IMG_1289_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700789993164-MIJR1RGW4IIBP7FGZ9ZM/IMG_1089_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435597305-B7V544M5DYSYED99WIS6/000030620027_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435614520-TLPYV4C419IPWLOQY5Z5/IMG_8513_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054727097-I5RZ2SG0GWYJHJWMYV99/IMG_1339-2_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435608076-P2OWFHNEHOFJE0Q4H1K6/IMG_0723_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435614844-3EHPIVTNEZHKKPBWUEUC/IMG_8521_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435596033-CPMGFP65SAUJA777QPXA/000030610034_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435596376-GHXGHBLBB8Y587PB76VI/000030620022_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435598312-B2FZNLN6DOOEQRSTVF1K/000030730001_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054760424-CPOFYE91LZZK8HTO2MEO/IMG_1397_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435599783-XAS405JVUY2YSAZ2BNIP/IMG_0080_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435600778-DMR61U0FGP6QOZAWJYI0/IMG_0163_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435597467-QEZ02X5L74K1O5TLDM9T/000030720001_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435601403-MAPK192SNCY0IQXR10QM/IMG_0272_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435615903-YRFI14G6NUFQN0F2KVQS/IMG_9606_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435599575-3ZAA0IEG4FVQC1BM9WKH/IMG_0066_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054804583-KLEWDQLD7L70G6HD3ED7/IMG_1143_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435601844-RZQCHTR0K8S5XXHBLITO/IMG_0330_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435602775-88X6F0EN86GLHQHTQNIQ/IMG_0346_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435605708-WK9E3O51G3X2NXRLL2T0/IMG_0493_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435602939-EFAS7PXSZXF7QFHRGPC4/IMG_0353_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435603737-OBCAG3CR4842M06LPRFK/IMG_0361_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435604953-KBPS1KU4RUNYS0TU3HDG/IMG_0451_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435605965-CDYQ2I1X1KCB0IJRTLZH/IMG_0498_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435606635-4U27LVYNPDXAUF08BUQS/IMG_0500_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435595156-Y8OAGDWC7R2J43NPBH66/000030610032_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435604728-DBETPOQLHHY7PSJKHAVV/IMG_0394_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435607078-JQTSCKV1N8TSFTEXO2NM/IMG_0552_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435607614-MR1UPABISZP5CNH7L0JX/IMG_0555_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466229945-63QOZOYS6004WU04NKZI/IMG_0819_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435608984-U5UMY4EQKHF8I8V6BVFD/IMG_0748_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435611029-9YA9YJWHC1N7DNOV3PRE/IMG_0935_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466858975-ISYRTJM96LSESJS03DYV/Smaller%2B1_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435611977-NX5MJ0A4GVPS3NB9MISS/IMG_1244_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466853745-QXLDMP2EWGAWNYLFZK0F/image-asset+%281%29_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466854226-7JT1JN6ZR8FR7OM2D8R0/image-asset+%282%29_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700790256652-2MZHN69GQRY3LIJNMNQQ/IMG_1237_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1714495488105-LWFKUFJE3EJRYZEAIVGS/IMG_0982_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054847924-MNSTPNIFLTP2IJZQIMMG/IMG_1436_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701835809910-3N0VJ1Z7QAL9WNEB7I1K/IMG_1372_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701063038303-I3FGLREK0QLNIOCO7HT3/IMG_0331_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466853291-LOB5TM1TFT6QU7Y01CQO/Ektachrome-2+%281%29_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1714495441005-W05NIF15X2YTP3RVUD18/IMG_1652_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466855240-GQWH3Q2LBUOIO2UDFY8U/image-asset_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466857992-3LPYYT5ZVK58SOV2OEJN/MP%2B1%2BResized-1_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700196533117-ZWAYJHJQ65MZTU99448G/IMG_1223_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700789866819-U3LC4QR6S6DYNRTYNEXY/IMG_1216_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700196533156-PX6SSYV6MNQ95KO9092U/IMG_1304_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700196534148-8II1OGE446691OU3X2XK/IMG_1136_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435595156-0K18NEKHYWGPGISRUOVC/000029400007_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435615456-WBKRJQ3HRLDDAF0SYI8K/IMG_9534_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1714495478898-VBBP95G2IA3IQUKD7YLW/IMG_1017_Border.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

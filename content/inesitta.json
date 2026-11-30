@@ -1,0 +1,160 @@
+{
+ "slug": "inesitta",
+ "title": "Inesitta",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/460820240&wmode=opaque",
+   "title": "Selects",
+   "ratio": 53.052
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">A film for jewelry brand, 'Inesitta' that combines film, digital, and VHS acquisition to invoke a sense of spontaneity, blur the time period and emphasize the timeless design of the jewelry.</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Directed and Edited by: Win Brooks</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604442158636-C109HJ1ST94HJTN6NOUZ/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270633045-CCCEWKBWGLCDEZ79W0AN/Inesitta+Film-31.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446588336-6CEPTNHX0TH8J4FWVSXC/FINAL+Prores.00_00_34_03.Still047.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270617097-G0OWR0BL4PTD1ZRUZA47/Inesitta+Film-44.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1645113465007-TWLPD5N0OHTZ75BNNYCK/Selects.00_12_15_07.Still005.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270698429-RG5C5D6PKPMEEMQNB3MR/Inesitta+Film-12.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270533279-T05KDW3200OW2HI3OZHN/Inesitta+-44.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604443080015-XWQULN5QFKSX11NRJJYY/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270786117-6Q3JBPFFJ4DCVTQ2KSYV/Inesitta+-32.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446638256-1ZJLBYPT9NM9D05FK4O0/FINAL+Prores.00_00_39_20.Still026.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270543312-XC0UMUBMFCQQMZHLPCVO/Inesitta+-46.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446448046-JE270BB7M4EATSAD30W9/FINAL+Prores.00_00_08_04.Still036.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446465923-PLGO2IO2NPC50EK3QOWY/FINAL+Prores.00_00_11_06.Still038.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446513047-J173OWT7KO9DPE3KT6JI/FINAL+Prores.00_00_19_17.Still042.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446527562-DP5B1KF0A9DCT9KURHGC/FINAL+Prores.00_00_27_09.Still044.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270733834-HU2SR3QTQ2Y4Q9EB49Q7/Inesitta+-50.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446749483-73BUPPHSB16AB902KQNV/FINAL+Prores.00_00_54_20.Still034.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446676471-ZKNJLRMA11U2UCR9H76W/FINAL+Prores.00_00_45_17.Still030.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446536264-Y61FQQ6DG2NYS3XEFPU1/FINAL+Prores.00_00_28_15.Still045.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270792503-WNUMDJI3I8OAEVF93BZ9/Inesitta+-26.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446626029-3Q39ILW09ZULLM503QLR/FINAL+Prores.00_00_34_15.Still048.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1601446700378-FXOZZI3DWVOIA48U0CHZ/FINAL+Prores.00_00_49_09.Still032.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1702270473496-5580Z0C5T3EW69HDCMYK/Inesitta+-3.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

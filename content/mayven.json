@@ -1,0 +1,31 @@
+{
+ "slug": "mayven",
+ "title": "Mayven",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/733780464?h=6f0d5efcd6",
+   "title": "Forage Draft 1.1",
+   "ratio": 56.338
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">An internal teaser for the launch of MAYVEN. The product is an interactive search engine where anyone can ask questions and obtain information about the products that consumers use everyday.</p>"
+  },
+  {
+   "type": "image",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/b6986afe-db41-4006-86ac-f4266557cd73/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

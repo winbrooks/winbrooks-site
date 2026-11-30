@@ -1,0 +1,100 @@
+{
+ "slug": "hazy-pup",
+ "title": "Hazy Pup",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/437235095&wmode=opaque",
+   "title": "Spot 1",
+   "ratio": 56.338
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">Two spots for Golden Road Brewing to launch their new Hazy Pup IPA.  The first, for broadcast,  conveys a sweltering summer day with man’s best friend. </p><p class=\"\" style=\"white-space:pre-wrap;\">For the second spot they wanted a shorter piece for digital platforms that had a timeless feel and was frenetic.  We found a second dog that perfectly resembled their branding and shot it on film at a local baseball field. </p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Directed and Edited by: Win Brooks</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/440742177&wmode=opaque",
+   "title": "Super 8",
+   "ratio": 58.537
+  },
+  {
+   "type": "gallery",
+   "design": "grid",
+   "items": [
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604535053331-AHNU0HKLMURGO3JOZUJW/image-asset.jpeg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604450153069-9USJNK68RDWTKB3LPONK/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604450882090-99FVY9L83A7PUNI382Z8/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604535542258-D08OKJYOM47PWE164EZR/image-asset.jpeg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604536635316-SUHSA3RK975KWVPF8B8O/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604536904472-L0VYV3IB5PPIEIEFZKEK/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604451356468-NMQ0C45LULIVGX8TMOK5/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604537629599-Y2FR9ZVE6BGZFJXCRUDU/image-asset.jpeg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604534413666-54C6R1RUED6R1A1QL12M/Spot+1+16x9.00_00_05_17.Still003.jpg",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604452697686-NCX52Z381NSTQP18OLD7/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1604452940080-EKCTBCNK3ZTW97CJV95R/image-asset.gif",
+     "alt": "",
+     "href": null,
+     "caption": ""
+    }
+   ],
+   "per_row": 1,
+   "aspect": "widescreen"
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+  }
+ ]
+}

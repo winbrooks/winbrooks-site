@@ -1,0 +1,30 @@
+{
+ "slug": "manus",
+ "title": "Manus",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/982452902?h=1b28963dbc",
+   "title": "Manus ll",
+   "ratio": 70.588
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">The alien hand falls in love.</p><p class=\"\" style=\"white-space:pre-wrap;\">Created for the British film festival, \"Straight 8.” The contest rules require entrants to send in undeveloped, thus unedited, rolls of Super 8mm film.  </p><p class=\"\" style=\"white-space:pre-wrap;\">Manus ll won the festival’s top prize and was screened at the 2024 Cannes Film Festival </p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Premiere, Cannes Film Festival 2024</em></p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Winner, Straight 8 Film Festival 2024</em></p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection, London Short Film Festival 2025</em></p><p class=\"\" data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"></p>"
+  },
+  {
+   "type": "video",
+   "src": "https://player.vimeo.com/video/762461326?h=e40b804dae",
+   "title": "Manus",
+   "ratio": 76.923
+  },
+  {
+   "type": "text",
+   "html": "<p class=\"\" style=\"white-space:pre-wrap;\">A lethal hand job from outer-space threatens a surfer on a lonely beach.</p><p class=\"\" style=\"white-space:pre-wrap;\">The grittier Manus prequel.</p><p class=\"\" style=\"white-space:pre-wrap;\"><em>Official Selection, DC Independent Film Festival 2024</em></p>"
+  }
+ ]
+}
