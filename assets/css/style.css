@@ -56,7 +56,7 @@ body.lb-open{overflow:hidden}
 /* ---- photography: staggered two-column ---- */
 .page-photos main{max-width:1040px}
 .gal-masonry{display:flex;gap:28px;align-items:flex-start}
-.gal-masonry .mcol{flex:1;min-width:0;display:flex;flex-direction:column;gap:28px}
+.gal-masonry .mcol{flex:1;min-width:0;display:flex;flex-direction:column;gap:56px}
 .gal-masonry figure{margin:0}
 .gal-masonry img,.gal-masonry video{width:100%;height:auto}
 /* ---- mobile ---- */
@@ -71,7 +71,7 @@ body.lb-open{overflow:hidden}
   .site-header nav.open{display:flex}
   .site-header nav a{font-size:14px;line-height:30px}
   main{padding:112px 20px 60px}
-  .gal-masonry,.gal-masonry .mcol{gap:14px}
+  .gal-masonry{gap:14px}.gal-masonry .mcol{gap:28px}
   .gal-grid{--cols:2!important}
   .lb-prev,.lb-next{font-size:28px;padding:10px}
 }
