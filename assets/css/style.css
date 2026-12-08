@@ -53,6 +53,10 @@ figcaption{font-family:'Jost','Futura','Helvetica Neue',sans-serif;font-weight:7
 .lb-close{top:6px;right:10px}.lb-prev{left:6px;top:50%;transform:translateY(-50%)}.lb-next{right:6px;top:50%;transform:translateY(-50%)}
 .lb-count{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ccc;font:12px/1 'Jost',sans-serif;letter-spacing:.1em}
 body.lb-open{overflow:hidden}
+.lightbox.has-cap img,.lightbox.has-cap video{max-height:82vh;margin-bottom:6vh}
+.lb-cap{position:absolute;bottom:36px;left:60px;right:60px;text-align:center;color:#fff;font-family:'Jost','Futura','Helvetica Neue',sans-serif}
+.lb-title{font-weight:700;font-size:14px;line-height:1.35;letter-spacing:.1em}
+.lb-note{font-size:12px;line-height:1.4;letter-spacing:.06em;color:#bbb;margin-top:4px}
 /* ---- photography: staggered two-column ---- */
 .page-photos main{max-width:none;padding-left:58px;padding-right:58px}
 .gal-masonry{display:flex;gap:28px;align-items:flex-start}

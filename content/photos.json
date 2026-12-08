@@ -8,27 +8,31 @@
    "items": [
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466854739-CKTHWP6IT2KPBKJ7ZSTR/image-asset+%283%29_Border.jpg",
-     "alt": "",
+     "alt": "Sami. (Ventura, 2021)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "Sami. (Ventura, 2021)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697467432206-JME35771T4CLZPG5MAH4/Screenshot+2023-10-16+at+8.41.00+AM_Border.png",
-     "alt": "",
+     "alt": "Blind couple in the rain. (Istanbul, 2019)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "Blind couple in the rain. (Istanbul, 2019)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466852827-SQ5R62CYY733O9ZEHTAO/%28WEB%29%2BFW%2B-%2B-1_Border.png",
-     "alt": "",
+     "alt": "« Landing » (Barstow, 2019)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "« Landing » (Barstow, 2019)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466858238-S0C8I0W3X3XHKEMLDL1S/Overcoat_Border.jpg",
-     "alt": "",
+     "alt": "FW/21 for FEAR THE COWBOY",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "FW/21 for FEAR THE COWBOY"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435611214-9OLREC1FPJE5KRGL3C4Q/IMG_1016_Border.jpg",
@@ -38,9 +42,10 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466859159-8ZY807U6JRXZ802EEHCJ/The%2BWindows-2_Border.jpg",
-     "alt": "",
+     "alt": "A view of the Blue Mosque from Hagia Sophia. (Istanbul, 2019)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "A view of the Blue Mosque from Hagia Sophia. (Istanbul, 2019)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435603946-1MHTH0JZE3ZAFFTDBWPE/IMG_0386_Border.jpg",
@@ -50,9 +55,10 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466852069-5GFHNPTV7VITS9U9GSOH/Baker%2BTiff_Border.jpg",
-     "alt": "",
+     "alt": "‘SS/20’ for INESITTA (Ojai, 2020)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "‘SS/20’ for INESITTA (Ojai, 2020)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1701054693569-AFSVXZNMX5OM7QKMZ6W9/IMG_1417_Border.jpg",
@@ -110,9 +116,10 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466857134-F597WSBX953Y7QOSJT64/image-asset_Border.png",
-     "alt": "",
+     "alt": "FW/20 for FEAR THE COWBOY (2020)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "FW/20 for FEAR THE COWBOY (2020)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435612817-3NKZON25N6AJ05SWCR9K/IMG_1289_Border.jpg",
@@ -314,9 +321,11 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466858975-ISYRTJM96LSESJS03DYV/Smaller%2B1_Border.jpg",
-     "alt": "",
+     "alt": "‘Distanced.’ for CHINOLA (Ventura, 2020)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "‘Distanced.’ for CHINOLA (Ventura, 2020)",
+     "note": "RB67 / Portra 400 / Home dev. & scan"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697435611977-NX5MJ0A4GVPS3NB9MISS/IMG_1244_Border.jpg",
@@ -326,15 +335,17 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466853745-QXLDMP2EWGAWNYLFZK0F/image-asset+%281%29_Border.jpg",
-     "alt": "",
+     "alt": "Opioid PSA cover",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "Opioid PSA cover"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466854226-7JT1JN6ZR8FR7OM2D8R0/image-asset+%282%29_Border.jpg",
-     "alt": "",
+     "alt": "SS/19, ‘Wanderers.’ for FEAR THE COWBOY",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "SS/19, ‘Wanderers.’ for FEAR THE COWBOY"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700790256652-2MZHN69GQRY3LIJNMNQQ/IMG_1237_Border.jpg",
@@ -368,9 +379,10 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466853291-LOB5TM1TFT6QU7Y01CQO/Ektachrome-2+%281%29_Border.jpg",
-     "alt": "",
+     "alt": "Velodrome. (Mar Vista, 2020)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "Velodrome. (Mar Vista, 2020)"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1714495441005-W05NIF15X2YTP3RVUD18/IMG_1652_Border.jpg",
@@ -380,15 +392,18 @@
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466855240-GQWH3Q2LBUOIO2UDFY8U/image-asset_Border.jpg",
-     "alt": "",
+     "alt": "Hannah Fae, Darker",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "Hannah Fae, Darker"
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466857992-3LPYYT5ZVK58SOV2OEJN/MP%2B1%2BResized-1_Border.jpg",
-     "alt": "",
+     "alt": "Dawn over Machu Picchu. (Peru, 2018)",
      "href": null,
-     "caption": ""
+     "caption": "",
+     "title": "Dawn over Machu Picchu. (Peru, 2018)",
+     "note": "A panorama stitched from 22 photos."
     },
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1700196533117-ZWAYJHJQ65MZTU99448G/IMG_1223_Border.jpg",

@@ -73,7 +73,8 @@ def render_masonry(items,root,ctx,first,ncol=2):
         for i,it in col:
             alt=it.get('alt') or it.get('caption') or ''
             mh=media(it['src'],alt,root,ctx,eager=(first and i<2)); fh,kind=full_href(it['src'],root)
-            o.append(f'<figure style="order:{i}"><a class="lb" href="{E(fh,True)}" data-i="{i}" data-kind="{kind}" data-alt="{E(alt,True)}">{mh}</a></figure>')
+            meta=''.join(f' data-{k}="{E(it[k],True)}"' for k in ('title','note') if it.get(k))
+            o.append(f'<figure style="order:{i}"><a class="lb" href="{E(fh,True)}" data-i="{i}" data-kind="{kind}" data-alt="{E(alt,True)}"{meta}>{mh}</a></figure>')
         o.append('</div>')
     o.append('</div>'); return ''.join(o)
 def render_gallery(b,root,ctx,first):

@@ -13,11 +13,11 @@
     vids.forEach(function(v){io.observe(v)});
   } else vids.forEach(function(v){v.src=v.dataset.src;v.autoplay=true});
   // lightbox
-  var box,media,count,items=[],idx=0,lastFocus;
+  var box,media,cap,count,items=[],idx=0,lastFocus;
   function build(){
     box=document.createElement('div');box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Image viewer');
-    box.innerHTML='<button class="lb-close" aria-label="Close">&times;</button><button class="lb-prev" aria-label="Previous">&#8249;</button><div class="lb-media"></div><button class="lb-next" aria-label="Next">&#8250;</button><div class="lb-count"></div>';
-    document.body.appendChild(box);media=box.querySelector('.lb-media');count=box.querySelector('.lb-count');
+    box.innerHTML='<button class="lb-close" aria-label="Close">&times;</button><button class="lb-prev" aria-label="Previous">&#8249;</button><div class="lb-media"></div><button class="lb-next" aria-label="Next">&#8250;</button><div class="lb-cap" aria-live="polite"></div><div class="lb-count"></div>';
+    document.body.appendChild(box);media=box.querySelector('.lb-media');count=box.querySelector('.lb-count');cap=box.querySelector('.lb-cap');
     box.querySelector('.lb-close').onclick=close;box.querySelector('.lb-prev').onclick=function(){go(-1)};box.querySelector('.lb-next').onclick=function(){go(1)};
     box.addEventListener('click',function(e){if(e.target===box||e.target===media)close()});
     var sx=null;box.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
@@ -29,6 +29,10 @@
     else{el=document.createElement('img');el.src=a.href;el.alt=a.dataset.alt||''}
     media.innerHTML='';media.appendChild(el);
     count.textContent=(idx+1)+' / '+items.length;
+    var ti=a.dataset.title||'',no=a.dataset.note||'';cap.innerHTML='';
+    if(ti){var t1=document.createElement('div');t1.className='lb-title';t1.textContent=ti;cap.appendChild(t1)}
+    if(no){var t2=document.createElement('div');t2.className='lb-note';t2.textContent=no;cap.appendChild(t2)}
+    box.classList.toggle('has-cap',!!(ti||no));
     box.querySelector('.lb-prev').style.display=box.querySelector('.lb-next').style.display=items.length>1?'':'none';
     // preload neighbour
     var nx=items[(idx+1)%items.length];if(nx&&nx.dataset.kind!=='video'){new Image().src=nx.href}
