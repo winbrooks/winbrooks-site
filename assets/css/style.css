@@ -13,7 +13,7 @@ body{margin:0;background:#fff;color:#222;font-family:'Nunito Sans','Helvetica Ne
 img,video,iframe{display:block;max-width:100%}
 a{color:#1612ed;text-decoration:none}
 /* ---- header ---- */
-.site-header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:flex-start;padding:48px 58px 0;pointer-events:none}
+.site-header{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:flex-start;padding:48px 58px 0;pointer-events:none}
 .site-header>*{pointer-events:auto}
 .site-title{font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:27px;line-height:46px;letter-spacing:.5em;color:#333;text-decoration:none;white-space:nowrap}
 .site-tagline{font-family:'Libre Caslon Text',Georgia,serif;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#bbb;margin:17px 0 0 0;line-height:13px}
