@@ -53,6 +53,12 @@ figcaption{font-family:'Jost','Futura','Helvetica Neue',sans-serif;font-weight:7
 .lb-close{top:6px;right:10px}.lb-prev{left:6px;top:50%;transform:translateY(-50%)}.lb-next{right:6px;top:50%;transform:translateY(-50%)}
 .lb-count{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ccc;font:12px/1 'Jost',sans-serif;letter-spacing:.1em}
 body.lb-open{overflow:hidden}
+/* ---- photography: staggered two-column ---- */
+.page-photos main{max-width:1040px}
+.gal-masonry{display:flex;gap:12px;align-items:flex-start}
+.gal-masonry .mcol{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px}
+.gal-masonry figure{margin:0}
+.gal-masonry img,.gal-masonry video{width:100%;height:auto}
 /* ---- mobile ---- */
 @media (max-width:800px){
   .text{font-size:15px}
@@ -65,6 +71,7 @@ body.lb-open{overflow:hidden}
   .site-header nav.open{display:flex}
   .site-header nav a{font-size:14px;line-height:30px}
   main{padding:112px 20px 60px}
+  .gal-masonry,.gal-masonry .mcol{gap:6px}
   .gal-grid{--cols:2!important}
   .lb-prev,.lb-next{font-size:28px;padding:10px}
 }

@@ -38,7 +38,7 @@
   function close(){box.classList.remove('open');document.body.classList.remove('lb-open');media.innerHTML='';if(lastFocus)lastFocus.focus()}
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a.lb');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
-    e.preventDefault();var g=a.closest('[data-gallery]');var list=[].slice.call(g.querySelectorAll('a.lb'));open(list,list.indexOf(a));
+    e.preventDefault();var g=a.closest('[data-gallery]');var list=[].slice.call(g.querySelectorAll('a.lb'));if(a.hasAttribute('data-i'))list.sort(function(x,y){return x.getAttribute('data-i')-y.getAttribute('data-i')});open(list,list.indexOf(a));
   });
   document.addEventListener('keydown',function(e){
     if(!box||!box.classList.contains('open'))return;

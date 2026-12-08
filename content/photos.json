@@ -4,7 +4,7 @@
  "blocks": [
   {
    "type": "gallery",
-   "design": "stacked",
+   "design": "masonry",
    "items": [
     {
      "src": "https://images.squarespace-cdn.com/content/v1/5d07b0b29941ab0001104b75/1697466854739-CKTHWP6IT2KPBKJ7ZSTR/image-asset+%283%29_Border.jpg",

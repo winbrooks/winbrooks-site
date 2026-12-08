@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE='https://winbrooks.com'
 SITE_NAME='WIN BROOKS'
-NAV=[('Select Work','/'),('Photography','/photos'),('Sculpture','/sculpture'),('Press & Contact','/contact')]
+NAV=[('Film','/'),('Photography','/photos'),('Sculpture','/sculpture'),('Press & Contact','/contact')]
 ORDER='home photos sculpture contact about street-fc-were-back dont-start manus sprite mayven chinola inesitta rattenfalle hazy-pup opioid-psa wanderers-ct vaxx-psa'.split()
 TODAY=datetime.date.today().isoformat()
 E=html.escape
@@ -62,11 +62,26 @@ def sanitize(h,root,ctx):
     p=San(root,ctx); p.feed(h); out=''.join(p.o)
     out=re.sub(r'<(p|h\d)([^>]*)>(\s|&nbsp;| |<br>)*</\1>','',out)  # drop empty paragraphs
     return out
+def render_masonry(items,root,ctx,first,ncol=2):
+    # place each photo (in order) into the currently shortest column -> staggered, balanced columns
+    cols=[[] for _ in range(ncol)]; hs=[0.0]*ncol
+    for i,it in enumerate(items):
+        w,h=dims(imap[it['src']]); c=hs.index(min(hs)); cols[c].append((i,it)); hs[c]+=h/w+0.02
+    o=['<div class="gal gal-masonry" data-gallery>']
+    for col in cols:
+        o.append('<div class="mcol">')
+        for i,it in col:
+            alt=it.get('alt') or it.get('caption') or ''
+            mh=media(it['src'],alt,root,ctx,eager=(first and i<2)); fh,kind=full_href(it['src'],root)
+            o.append(f'<figure style="order:{i}"><a class="lb" href="{E(fh,True)}" data-i="{i}" data-kind="{kind}" data-alt="{E(alt,True)}">{mh}</a></figure>')
+        o.append('</div>')
+    o.append('</div>'); return ''.join(o)
 def render_gallery(b,root,ctx,first):
     design=b['design']; items=b['items']; o=[]
     if design=='grid':
         pr=b.get('per_row',2); asp=b.get('aspect','widescreen'); fit='fill' if asp in('widescreen','standard','square') else 'fit'
         o.append(f'<div class="gal gal-grid fit-{fit} asp-{asp}" style="--cols:{pr}" data-gallery>')
+    elif design=='masonry': return render_masonry(items,root,ctx,first)
     else: o.append('<div class="gal gal-stack" data-gallery>')
     for i,it in enumerate(items):
         href=link(it.get('href'),root,ctx); alt=it.get('alt') or it.get('caption') or ''
@@ -170,7 +185,7 @@ def main():
         out=f'{R}/index.html' if slug=='home' else f'{R}/{slug}/index.html'
         write(out,layout(slug,render_blocks(slug,root)))
     # 404 (served at arbitrary depth -> inject <base>)
-    p404=layout('home',f'<div class="text notfound"><h1>Page not found</h1><p><a href="./">Back to Select Work</a></p></div>')
+    p404=layout('home',f'<div class="text notfound"><h1>Page not found</h1><p><a href="./">Back to Film</a></p></div>')
     p404=p404.replace('<title>WIN BROOKS</title>','<title>Page not found — WIN BROOKS</title>').replace('<meta name="viewport" content="width=device-width, initial-scale=1">','<meta name="viewport" content="width=device-width, initial-scale=1">\n<script>document.write(\'<base href="\'+(location.hostname.indexOf("github.io")>-1?"/winbrooks-site/":"/")+\'">\')</script>')
     p404=re.sub(r'<link rel="canonical"[^>]*>\n','',p404).replace('<meta name="description" content="'+E(DESC['home'],True)+'">','<meta name="robots" content="noindex">\n<meta name="description" content="Page not found.">')
     write(R+'/404.html',p404)
