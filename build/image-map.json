@@ -3562,5 +3562,65 @@
   ],
   "web_dims": "2400x1600",
   "bytes_web": 602695
+ },
+ {
+  "old_url": "local:sculpture/Birds Timeline .00_00_24_17.Still001.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/sculpture-01-birds.jpg",
+  "dims_declared": "3840x2160",
+  "alt": "Detail of the mechanism: blackened steel cams and brass guides",
+  "actual_dims": "3840x2160",
+  "web": [
+   "assets/img/sculpture/sculpture-01-birds.webp",
+   "assets/img/sculpture/sculpture-01-birds.jpg"
+  ],
+  "web_dims": "2400x1350",
+  "bytes_original": 2068191,
+  "bytes_web": 283773
+ },
+ {
+  "old_url": "local:sculpture/Birds Timeline .00_00_30_19.Still002.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/sculpture-02-birds.jpg",
+  "dims_declared": "3840x2160",
+  "alt": "The full mechanism on its stone and walnut base",
+  "actual_dims": "3840x2160",
+  "web": [
+   "assets/img/sculpture/sculpture-02-birds.webp",
+   "assets/img/sculpture/sculpture-02-birds.jpg"
+  ],
+  "web_dims": "2400x1350",
+  "bytes_original": 2083701,
+  "bytes_web": 363376
+ },
+ {
+  "old_url": "local:sculpture/Birds Timeline .00_00_50_19.Still003.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/sculpture-03-birds.jpg",
+  "dims_declared": "3840x2160",
+  "alt": "Paper birds on steel rods, in flight",
+  "actual_dims": "3840x2160",
+  "web": [
+   "assets/img/sculpture/sculpture-03-birds.webp",
+   "assets/img/sculpture/sculpture-03-birds.jpg"
+  ],
+  "web_dims": "2400x1350",
+  "bytes_original": 1550883,
+  "bytes_web": 116880
+ },
+ {
+  "old_url": "local:sculpture/Birds Timeline .00_01_10_11.Still004.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/sculpture-04-birds.jpg",
+  "dims_declared": "3840x2160",
+  "alt": "Birds, full view: the mechanism with paper birds above",
+  "actual_dims": "3840x2160",
+  "web": [
+   "assets/img/sculpture/sculpture-04-birds.webp",
+   "assets/img/sculpture/sculpture-04-birds.jpg"
+  ],
+  "web_dims": "2400x1350",
+  "bytes_original": 1814688,
+  "bytes_web": 170803
  }
 ]

@@ -7,8 +7,8 @@ from urllib.parse import urlparse
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE='https://winbrooks.com'
 SITE_NAME='WIN BROOKS'
-NAV=[('Select Work','/'),('Photography','/photos'),('Press & Contact','/contact')]
-ORDER='home photos contact about street-fc-were-back dont-start manus sprite mayven chinola inesitta rattenfalle hazy-pup opioid-psa wanderers-ct vaxx-psa'.split()
+NAV=[('Select Work','/'),('Photography','/photos'),('Sculpture','/sculpture'),('Press & Contact','/contact')]
+ORDER='home photos sculpture contact about street-fc-were-back dont-start manus sprite mayven chinola inesitta rattenfalle hazy-pup opioid-psa wanderers-ct vaxx-psa'.split()
 TODAY=datetime.date.today().isoformat()
 E=html.escape
 imap={m['old_url']:m for m in json.load(open(R+'/build/image-map.json'))}
@@ -84,7 +84,7 @@ def render_blocks(slug,root):
     for b in pages[slug]['blocks']:
         t=b['type']; ctx=slug
         if t=='video':
-            o.append(f'<div class="video" style="--ratio:{b["ratio"]}%"><iframe src="{E(b["src"],True)}" title="{E(b.get("title") or pages[slug]["title"],True)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>')
+            o.append(f'<div class="video" style="--ratio:{b["ratio"]}%"><iframe src="{E(b["src"],True)}" title="{E(b.get("title") or pages[slug]["title"],True)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>')
         elif t=='text': o.append('<div class="text">'+sanitize(b['html'],root,ctx)+'</div>')
         elif t=='gallery': o.append(render_gallery(b,root,ctx,first)); first=False
         elif t=='image':
@@ -109,7 +109,7 @@ for it in pages['home']['blocks'][0]['items']:
     if s and m: HOME_IMG[s]=[x for x in m['web'] if x.endswith('.jpg')][0]
 HOME_IMG['home']=HOME_IMG.get('street-fc-were-back')
 DESC={'home':"Win Brooks is an award-winning film and music-video director based in Los Angeles. Selected work: narrative shorts, music videos, fashion films and commercials.",
- 'photos':"Photography by Win Brooks.",'contact':"Contact and press for Los Angeles film and music-video director Win Brooks.",'about':None}
+ 'photos':"Photography by Win Brooks.",'sculpture':"Sculpture No. 1: “Birds” — a kinetic sculpture by Win Brooks.",'contact':"Contact and press for Los Angeles film and music-video director Win Brooks.",'about':None}
 def description(slug):
     if DESC.get(slug): return DESC[slug]
     for b in pages[slug]['blocks']:

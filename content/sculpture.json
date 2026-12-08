@@ -1,0 +1,46 @@
+{
+ "slug": "sculpture",
+ "title": "Sculpture",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://www.youtube.com/embed/x6zZTnXl0ck",
+   "title": "Sculpture No. 1: \"Birds\"",
+   "ratio": 56.25
+  },
+  {
+   "type": "text",
+   "html": "<p style=\"text-align:center;\">Sculpture No. 1: “Birds”</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "local:sculpture/Birds Timeline .00_00_24_17.Still001.jpg",
+     "alt": "Detail of the mechanism: blackened steel cams and brass guides",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/Birds Timeline .00_00_30_19.Still002.jpg",
+     "alt": "The full mechanism on its stone and walnut base",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/Birds Timeline .00_00_50_19.Still003.jpg",
+     "alt": "Paper birds on steel rods, in flight",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/Birds Timeline .00_01_10_11.Still004.jpg",
+     "alt": "Birds, full view: the mechanism with paper birds above",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}
