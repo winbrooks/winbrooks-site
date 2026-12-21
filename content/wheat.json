@@ -17,6 +17,30 @@
    "design": "stacked",
    "items": [
     {
+     "src": "local:sculpture/wheat-loop-1.gif",
+     "alt": "Brick fragments rising and falling on brass rods",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/wheat-loop-2.gif",
+     "alt": "Heads of wheat swaying",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/wheat-loop-3.gif",
+     "alt": "The whole sculpture in motion, wheat high above the bricks",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
      "src": "local:sculpture/Wheat still 01.jpg",
      "alt": "Close detail of Wheat: a rough cast-iron slab on brass rods, with fragments of red brick hanging below",
      "href": null,

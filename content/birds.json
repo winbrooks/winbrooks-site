@@ -17,6 +17,30 @@
    "design": "stacked",
    "items": [
     {
+     "src": "local:sculpture/birds-loop-1.gif",
+     "alt": "The steel cams turning in close-up",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/birds-loop-2.gif",
+     "alt": "Paper birds flapping their wings",
+     "href": null,
+     "caption": ""
+    },
+    {
+     "src": "local:sculpture/birds-loop-3.gif",
+     "alt": "The whole sculpture in motion, birds high above the mechanism",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
      "src": "local:sculpture/Birds Timeline .00_00_24_17.Still001.jpg",
      "alt": "Detail of the mechanism: blackened steel cams and brass guides",
      "href": null,

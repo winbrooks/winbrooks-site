@@ -3667,5 +3667,101 @@
   "web_dims": "2400x1802",
   "bytes_original": 10267900,
   "bytes_web": 519945
+ },
+ {
+  "old_url": "local:sculpture/birds-loop-1.gif",
+  "page": "sculpture",
+  "original": "originals/sculpture/birds-loop-1.gif",
+  "dims_declared": "1280x720",
+  "alt": "The steel cams turning in close-up",
+  "actual_dims": "1280x720",
+  "web": [
+   "assets/img/sculpture/birds-loop-1.mp4",
+   "assets/img/sculpture/birds-loop-1.jpg"
+  ],
+  "web_dims": "1280x720",
+  "animated": true,
+  "bytes_original": 5648802,
+  "bytes_web": 470423
+ },
+ {
+  "old_url": "local:sculpture/birds-loop-2.gif",
+  "page": "sculpture",
+  "original": "originals/sculpture/birds-loop-2.gif",
+  "dims_declared": "1280x720",
+  "alt": "Paper birds flapping their wings",
+  "actual_dims": "1280x720",
+  "web": [
+   "assets/img/sculpture/birds-loop-2.mp4",
+   "assets/img/sculpture/birds-loop-2.jpg"
+  ],
+  "web_dims": "1280x720",
+  "animated": true,
+  "bytes_original": 2625262,
+  "bytes_web": 159251
+ },
+ {
+  "old_url": "local:sculpture/birds-loop-3.gif",
+  "page": "sculpture",
+  "original": "originals/sculpture/birds-loop-3.gif",
+  "dims_declared": "1280x720",
+  "alt": "The whole sculpture in motion, birds high above the mechanism",
+  "actual_dims": "1280x720",
+  "web": [
+   "assets/img/sculpture/birds-loop-3.mp4",
+   "assets/img/sculpture/birds-loop-3.jpg"
+  ],
+  "web_dims": "1280x720",
+  "animated": true,
+  "bytes_original": 2152707,
+  "bytes_web": 138109
+ },
+ {
+  "old_url": "local:sculpture/wheat-loop-1.gif",
+  "page": "sculpture",
+  "original": "originals/sculpture/wheat-loop-1.gif",
+  "dims_declared": "1280x720",
+  "alt": "Brick fragments rising and falling on brass rods",
+  "actual_dims": "1280x720",
+  "web": [
+   "assets/img/sculpture/wheat-loop-1.mp4",
+   "assets/img/sculpture/wheat-loop-1.jpg"
+  ],
+  "web_dims": "1280x720",
+  "animated": true,
+  "bytes_original": 8508032,
+  "bytes_web": 682020
+ },
+ {
+  "old_url": "local:sculpture/wheat-loop-2.gif",
+  "page": "sculpture",
+  "original": "originals/sculpture/wheat-loop-2.gif",
+  "dims_declared": "1280x720",
+  "alt": "Heads of wheat swaying",
+  "actual_dims": "1280x720",
+  "web": [
+   "assets/img/sculpture/wheat-loop-2.mp4",
+   "assets/img/sculpture/wheat-loop-2.jpg"
+  ],
+  "web_dims": "1280x720",
+  "animated": true,
+  "bytes_original": 4582903,
+  "bytes_web": 514280
+ },
+ {
+  "old_url": "local:sculpture/wheat-loop-3.gif",
+  "page": "sculpture",
+  "original": "originals/sculpture/wheat-loop-3.gif",
+  "dims_declared": "1280x720",
+  "alt": "The whole sculpture in motion, wheat high above the bricks",
+  "actual_dims": "1280x720",
+  "web": [
+   "assets/img/sculpture/wheat-loop-3.mp4",
+   "assets/img/sculpture/wheat-loop-3.jpg"
+  ],
+  "web_dims": "1280x720",
+  "animated": true,
+  "bytes_original": 4465100,
+  "bytes_web": 335726
  }
 ]
