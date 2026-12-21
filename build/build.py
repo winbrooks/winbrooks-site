@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE='https://winbrooks.com'
 SITE_NAME='WIN BROOKS'
-NAV=[('Film','/'),('Photography','/photos'),('Sculpture','/sculpture'),('Press & Contact','/contact')]
+NAV=[('Film','/'),('Sculpture','/sculpture'),('Photography','/photos'),('Press & Contact','/contact')]
 ORDER='home photos sculpture birds wheat contact about street-fc-were-back dont-start manus sprite mayven chinola inesitta rattenfalle hazy-pup opioid-psa wanderers-ct vaxx-psa'.split()
 TODAY=datetime.date.today().isoformat()
 E=html.escape
