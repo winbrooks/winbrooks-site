@@ -3637,5 +3637,35 @@
   "web_dims": "2000x1125",
   "bytes_original": 207401,
   "bytes_web": 248827
+ },
+ {
+  "old_url": "local:sculpture/Bird Thumb Square.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/thumb-birds.jpg",
+  "dims_declared": "5328x4000",
+  "alt": "Sculpture No. 1: “Birds”",
+  "actual_dims": "5328x4000",
+  "web": [
+   "assets/img/sculpture/thumb-birds.webp",
+   "assets/img/sculpture/thumb-birds.jpg"
+  ],
+  "web_dims": "2400x1802",
+  "bytes_original": 12628001,
+  "bytes_web": 604393
+ },
+ {
+  "old_url": "local:sculpture/Wheat Thumb Square.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/thumb-wheat.jpg",
+  "dims_declared": "5328x4000",
+  "alt": "Sculpture No. 2: “Wheat”",
+  "actual_dims": "5328x4000",
+  "web": [
+   "assets/img/sculpture/thumb-wheat.webp",
+   "assets/img/sculpture/thumb-wheat.jpg"
+  ],
+  "web_dims": "2400x1802",
+  "bytes_original": 9820679,
+  "bytes_web": 513542
  }
 ]
