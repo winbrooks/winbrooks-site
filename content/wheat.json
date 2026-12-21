@@ -1,0 +1,28 @@
+{
+ "slug": "wheat",
+ "title": "Sculpture No. 2: “Wheat”",
+ "blocks": [
+  {
+   "type": "video",
+   "src": "https://www.youtube.com/embed/HbfkPZ_lc3Q",
+   "title": "Sculpture No. 2: \"Wheat\"",
+   "ratio": 56.25
+  },
+  {
+   "type": "text",
+   "html": "<p style=\"text-align:center;\">Sculpture No. 2: “Wheat”</p>"
+  },
+  {
+   "type": "gallery",
+   "design": "stacked",
+   "items": [
+    {
+     "src": "local:sculpture/Wheat still 01.jpg",
+     "alt": "Close detail of Wheat: a rough cast-iron slab on brass rods, with fragments of red brick hanging below",
+     "href": null,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}
