@@ -125,7 +125,7 @@ for it in pages['home']['blocks'][0]['items']:
     if s and m: HOME_IMG[s]=[x for x in m['web'] if x.endswith('.jpg')][0]
 HOME_IMG['home']=HOME_IMG.get('street-fc-were-back')
 DESC={'home':"Win Brooks is an award-winning film and music-video director based in Los Angeles. Selected work: narrative shorts, music videos, fashion films and commercials.",
- 'photos':"Photography by Win Brooks.",'sculpture':"Sculpture No. 1: “Birds” — a kinetic sculpture by Win Brooks.",'contact':"Contact and press for Los Angeles film and music-video director Win Brooks.",'about':None}
+ 'photos':"Photography by Win Brooks.",'sculpture':"Sculpture by Win Brooks: No. 1 “Birds” and No. 2 “Wheat.”",'contact':"Contact and press for Los Angeles film and music-video director Win Brooks.",'about':None}
 def description(slug):
     if DESC.get(slug): return DESC[slug]
     for b in pages[slug]['blocks']:

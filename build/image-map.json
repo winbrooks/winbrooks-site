@@ -3622,5 +3622,20 @@
   "web_dims": "2400x1350",
   "bytes_original": 1814688,
   "bytes_web": 170803
+ },
+ {
+  "old_url": "local:sculpture/Wheat still 01.jpg",
+  "page": "sculpture",
+  "original": "originals/sculpture/sculpture-05-wheat.jpg",
+  "dims_declared": "2000x1125",
+  "alt": "Close detail of Wheat: a rough cast-iron slab on brass rods, with fragments of red brick hanging below",
+  "actual_dims": "2000x1125",
+  "web": [
+   "assets/img/sculpture/sculpture-05-wheat.webp",
+   "assets/img/sculpture/sculpture-05-wheat.jpg"
+  ],
+  "web_dims": "2000x1125",
+  "bytes_original": 207401,
+  "bytes_web": 248827
  }
 ]
