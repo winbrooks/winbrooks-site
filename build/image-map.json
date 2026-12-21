@@ -3639,33 +3639,33 @@
   "bytes_web": 248827
  },
  {
-  "old_url": "local:sculpture/Bird Thumb Square.jpg",
+  "old_url": "local:sculpture/Final birds Thumb.jpg",
   "page": "sculpture",
-  "original": "originals/sculpture/thumb-birds.jpg",
-  "dims_declared": "5328x4000",
+  "original": "originals/sculpture/thumb-birds-final.jpg",
+  "dims_declared": "4714x3540",
   "alt": "Sculpture No. 1: “Birds”",
-  "actual_dims": "5328x4000",
+  "actual_dims": "4714x3540",
   "web": [
-   "assets/img/sculpture/thumb-birds.webp",
-   "assets/img/sculpture/thumb-birds.jpg"
+   "assets/img/sculpture/thumb-birds-final.webp",
+   "assets/img/sculpture/thumb-birds-final.jpg"
   ],
   "web_dims": "2400x1802",
-  "bytes_original": 12628001,
-  "bytes_web": 604393
+  "bytes_original": 9723869,
+  "bytes_web": 577690
  },
  {
-  "old_url": "local:sculpture/Wheat Thumb Square.jpg",
+  "old_url": "local:sculpture/Wheat Thumb Square less blue.jpg",
   "page": "sculpture",
-  "original": "originals/sculpture/thumb-wheat.jpg",
+  "original": "originals/sculpture/thumb-wheat-final.jpg",
   "dims_declared": "5328x4000",
   "alt": "Sculpture No. 2: “Wheat”",
   "actual_dims": "5328x4000",
   "web": [
-   "assets/img/sculpture/thumb-wheat.webp",
-   "assets/img/sculpture/thumb-wheat.jpg"
+   "assets/img/sculpture/thumb-wheat-final.webp",
+   "assets/img/sculpture/thumb-wheat-final.jpg"
   ],
   "web_dims": "2400x1802",
-  "bytes_original": 9820679,
-  "bytes_web": 513542
+  "bytes_original": 10267900,
+  "bytes_web": 519945
  }
 ]
