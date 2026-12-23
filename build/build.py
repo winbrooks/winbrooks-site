@@ -173,7 +173,7 @@ def layout(slug,body):
 '''
 def header(root,nav):
     return f'''<header class="site-header">
-<a class="site-title" href="{root or './'}">WIN BROOKS</a><span class="site-tagline">Director</span>
+<a class="site-title" href="{root or './'}">WIN BROOKS</a><span class="site-tagline">Sculptor &amp; Director</span>
 <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
 <nav id="site-nav" aria-label="Main">{nav}</nav>
 </header>'''
