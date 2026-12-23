@@ -21,6 +21,14 @@ a{color:#1612ed;text-decoration:none}
 .site-header nav a{color:#222;text-decoration:none;line-height:24px}
 .site-header nav a:hover,.site-header nav a[aria-current]{text-decoration:line-through}
 .nav-toggle{display:none}
+.site-tagline,.site-header nav a{white-space:nowrap}
+/* mid widths: tagline drops under the name so the nav stays on one line */
+@media (min-width:801px) and (max-width:1150px){
+  .site-header{padding-left:32px;padding-right:32px}
+  .site-title{letter-spacing:.34em}
+  .site-tagline{position:absolute;top:94px;left:32px;margin:0}
+  .site-header nav{gap:10px}
+}
 /* ---- content ---- */
 main{max-width:750px;margin:0 auto;padding:142px 0 50px}
 .gal-stack figure{margin:0 0 28px}
