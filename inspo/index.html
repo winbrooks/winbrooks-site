@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Moving Parts — Issue 01</title>
+<style>
+:root{--paper:#f2efe8;--ink:#171614;--mute:#7b766c;--accent:#c98a00}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 "Iowan Old Style",Palatino,Georgia,serif}
+img,video{display:block;width:100%}
+button{font:inherit;cursor:pointer;background:none;border:1px solid currentColor;color:inherit;border-radius:40px;padding:.5em 1.4em}
+.label{font:11px/1.4 "Helvetica Neue",Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+#home{padding:6vw 4vw 8vw}#home h1{margin-bottom:.35em}
+#index{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:36px 20px;padding-top:30px}
+#index a{color:inherit;text-decoration:none}#index img{aspect-ratio:1;object-fit:cover;background:#ddd8cd;transition:transform .4s}
+#index .sq{overflow:hidden}#index a:hover img{transform:scale(1.04)}#index a:hover p{color:var(--accent)}
+#index p{font-size:20px;line-height:1.2;padding-top:8px}
+@media(max-width:800px){#index{grid-template-columns:1fr 1fr;gap:22px 10px}#index p{font-size:16px}}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid #0002;display:flex;gap:22px;overflow-x:auto;padding:14px 4vw;white-space:nowrap;align-items:center}
+nav a{color:inherit;text-decoration:none}nav button{padding:.2em 1em;flex:none}nav button:first-of-type{margin-left:auto}
+.opener{display:grid;grid-template-columns:1fr 1.4fr;border-top:1px solid #0002}
+.opener>div:first-child{padding:6vw 4vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.opener h2{font-size:clamp(44px,6.5vw,104px);font-weight:400;line-height:.95;letter-spacing:-.02em}
+.opener figure{align-self:center;cursor:zoom-in}.opener figure>*{height:auto;margin:0 auto}
+blockquote{font-size:clamp(20px,2vw,28px);font-style:italic;line-height:1.35}
+.bio{padding:40px 4vw 0;max-width:calc(70ch + 8vw);font-size:19px}.bio a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}.bio p+p{margin-top:12px;color:var(--mute)}
+.grid{columns:4 260px;column-gap:18px;padding:40px 4vw}
+.tile{break-inside:avoid;margin-bottom:18px;cursor:zoom-in;position:relative}
+.media{position:relative;background:#ddd8cd}.media>*{height:100%;object-fit:cover}.media video{position:absolute;inset:0}
+.badge{position:absolute;left:8px;bottom:8px;background:#000a;color:#fff;padding:2px 9px;border-radius:20px;pointer-events:none;width:auto!important;height:auto!important}
+figcaption{font-size:14px;padding-top:6px;color:var(--mute)}
+.more{text-align:center;padding:0 0 60px}
+#box{position:fixed;inset:0;background:#0b0b0af5;z-index:9;color:#eee;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px}
+#box.on{display:flex}#stage{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+#stage>*{max-width:100%;max-height:100%;width:auto;height:auto}#stage video{width:min(100%,1300px);height:100%}
+#box .bar{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center}
+footer{padding:60px 6vw;color:var(--mute)}
+@media(max-width:800px){.opener{grid-template-columns:1fr}.grid{columns:2 140px;column-gap:10px}}
+</style>
+<header id="home"><h1>Moving Parts</h1><div class="label" id="count"></div><div id="index"></div></header><nav class="label" id="nav"></nav><main id="main"></main>
+<footer class="label">A private reference collection. All work belongs to its artists.</footer>
+<div id="box" role="dialog" aria-modal="true"><div id="stage"></div><div id="cap"></div>
+<div class="bar label"><button data-a="prev">← Previous</button><button data-a="rand">Surprise me</button><button data-a="next">Next →</button><button data-a="close">Close</button></div></div>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s), url=p=>p.split('/').map(encodeURIComponent).join('/');
+const el=(tag,props={},...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n};
+// preferred cover and opening images, matched against file names
+const HERO={ganson:'20170205',potts:'Salient',grayber:'CavityMechanism10.gif',horn:'Pfauenmaschine_Stefan',yoon:'Wings, Kinetic Sculpture',townley:'Colorola5',levy:'005_014',fontaine:'Quel beau sourire',shawcross:'Timepiece, 2013'};
+// quotes come from your own files; add more here
+const QUOTE={potts:['I am looking for the gracefulness that surrounds us, I use the talents I have to try and bring it forth.','Bob Potts, from the bio in your folder']};
+// turns [words](link) in a bio into links
+function bio(t){
+  const p=el('p'); let last=0;
+  for(const m of t.matchAll(/\[([^\]]+)\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)){
+    p.append(t.slice(last,m.index),el('a',{href:m[2],textContent:m[1],target:'_blank',rel:'noreferrer'})); last=m.index+m[0].length;
+  }
+  p.append(t.slice(last));
+  return el('div',{className:'bio'},p,el('p',{className:'label',textContent:'Linked facts have a source. The rest still needs checking.'}));
+}
+const PAGE=16, all=[]; let cur=0;
+const FULL=location.hash.startsWith('#full'), TOTAL=ISSUE.reduce((n,s)=>n+s.items.length,0);
+if(!FULL) ISSUE.forEach(s=>s.items=s.items.filter(i=>!i.x));
+const swap=()=>{history.replaceState(null,'',FULL?location.pathname:'#full');location.reload()};
+const hero=s=>s.items.find(i=>HERO[s.slug]&&i.f.includes(HERO[s.slug]))||s.items.filter(i=>i.w&&i.r>1).sort((a,b)=>b.w-a.w)[0]||s.items.find(i=>i.k==='image')||s.items[0];
+const still=i=>i.k==='gif'?i.src:i.thumb;
+
+function media(i,ratio){
+  const box=el('div',{className:'media'}), img=el('img',{loading:'lazy',src:url(still(i)),alt:i.t});
+  box.style.aspectRatio=ratio||i.r; box.append(img);
+  if(i.k==='still') box.append(el('span',{className:'badge label',textContent:'Film still'}));
+  if(i.k==='video'){
+    box.append(el('span',{className:'badge label',textContent:'Film'})); let v;
+    box.onmouseenter=()=>{v=el('video',{src:url(i.src),muted:true,loop:true,autoplay:true,playsInline:true});img.after(v)};
+    box.onmouseleave=()=>v&&v.remove();
+  }
+  return box;
+}
+function tile(i){
+  const f=el('figure',{className:'tile',tabIndex:0},media(i));
+  if(i.t) f.append(el('figcaption',{textContent:i.t}));
+  f.onclick=()=>open(i.n); f.onkeydown=e=>e.key==='Enter'&&open(i.n); return f;
+}
+ISSUE.forEach(s=>s.items.forEach(i=>{i.n=all.length;i.artist=s.name;all.push(i)}));
+
+const ARTISTS=ISSUE.filter(s=>s.slug!=='studies'&&s.slug!=='loose');
+$('#count').textContent=`${ARTISTS.length} artists · ${all.length} works and film stills`;
+const jump=(e,id)=>{e.preventDefault();document.getElementById(id).scrollIntoView()};
+ISSUE.forEach((s,n)=>{
+  const num=String(n+1).padStart(2,'0');
+  if(!n) $('#nav').append(el('a',{href:'#home',onclick:e=>jump(e,'home'),textContent:'↑ Index'}));
+  $('#nav').append(el('a',{href:'#'+s.slug,onclick:e=>jump(e,s.slug),textContent:s.name}));
+  if(ARTISTS.includes(s)) $('#index').append(el('a',{href:'#'+s.slug,onclick:e=>jump(e,s.slug)},
+    el('div',{className:'sq'},el('img',{loading:'lazy',src:url(s.cover),alt:''})),el('p',{textContent:s.name})));
+  const h=hero(s), q=QUOTE[s.slug], fig=el('figure',{},el('img',{loading:'lazy',src:url(still(h)),alt:h.t}));
+  // the picture keeps its own shape: full column width unless that would be taller than the screen
+  Object.assign(fig.firstChild.style,{aspectRatio:h.r,width:`min(100%, ${90*h.r}vh)`});
+  fig.onclick=()=>open(h.n);
+  const left=el('div',{},el('div',{className:'label',textContent:`Chapter ${num}`}),el('h2',{textContent:s.name}));
+  if(q) left.append(el('div',{},el('blockquote',{textContent:`“${q[0]}”`}),el('p',{className:'label',textContent:q[1]})));
+  else left.append(el('div',{className:'label',textContent:`${s.items.length} pieces`}));
+  const grid=el('div',{className:'grid'}), sec=el('article',{id:s.slug},el('div',{className:'opener'},left,fig));
+  if(s.bio) sec.append(bio(s.bio));
+  sec.append(grid);
+  let shown=0;
+  const btn=el('button',{className:'label'});
+  const add=c=>{s.items.slice(shown,shown+c).forEach(i=>grid.append(tile(i)));shown=Math.min(shown+c,s.items.length);
+    btn.textContent=`Show all ${s.items.length}`;btn.hidden=shown>=s.items.length};
+  btn.onclick=()=>add(s.items.length); add(PAGE);
+  sec.append(el('div',{className:'more'},btn)); $('#main').append(sec);
+});
+$('#nav').append(el('button',{className:'label',textContent:'Surprise me',onclick:()=>rand()}),
+  el('button',{className:'label',id:'mode',textContent:FULL?'Back to the edit':`Full archive (${TOTAL})`,onclick:swap}));
+
+function open(n){
+  cur=(n+all.length)%all.length; const i=all[cur];
+  const m=i.k==='video'?el('video',{src:url(i.src),poster:url(i.thumb),controls:true,autoplay:true,loop:true}):el('img',{src:url(i.src),alt:i.t});
+  $('#stage').replaceChildren(m); $('#cap').textContent=[i.artist,i.t].filter(Boolean).join(' — '); $('#box').classList.add('on'); document.body.style.overflow='hidden';
+}
+const close=()=>{$('#box').classList.remove('on');$('#stage').replaceChildren();document.body.style.overflow=''};
+const rand=()=>open(Math.floor(Math.random()*all.length));
+$('#box').onclick=e=>{const a=e.target.dataset.a; if(a==='prev')open(cur-1); else if(a==='next')open(cur+1); else if(a==='rand')rand(); else if(a==='close'||e.target.id==='stage')close()};
+addEventListener('keydown',e=>{if(!$('#box').classList.contains('on'))return; if(e.key==='Escape')close(); if(e.key==='ArrowRight')open(cur+1); if(e.key==='ArrowLeft')open(cur-1)});
+</script></html>
