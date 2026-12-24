@@ -27,6 +27,8 @@ blockquote{font-size:clamp(20px,2vw,28px);font-style:italic;line-height:1.35}
 .badge{position:absolute;left:8px;bottom:8px;background:#000a;color:#fff;padding:5px 7px;border-radius:6px;line-height:0;pointer-events:none;width:auto!important;height:auto!important}
 figcaption{font-size:14px;padding-top:6px;color:var(--mute)}
 .more{text-align:center;padding:0 0 60px}
+.clips{padding:0 4vw;border-top:1px solid #0002;padding-top:24px}.clips+.grid{padding-top:16px}
+.group{padding:40px 4vw 0}.group+.grid{padding-top:14px}.grid:empty,.group[hidden]{display:none}
 #box{position:fixed;inset:0;background:#0b0b0af5;z-index:9;color:#eee;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px}
 #box.on{display:flex}#stage{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
 #stage>*{max-width:100%;max-height:100%;width:auto;height:auto}#stage video{width:min(100%,1300px);height:100%}
@@ -43,7 +45,7 @@ footer{padding:60px 6vw;color:var(--mute)}
 const $=s=>document.querySelector(s), url=p=>p.split('/').map(encodeURIComponent).join('/');
 const el=(tag,props={},...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n};
 // preferred cover and opening images, matched against file names
-const HERO={ganson:'20170205',potts:'Salient',grayber:'CavityMechanism10.gif',horn:'Pfauenmaschine_Stefan',yoon:'Wings, Kinetic Sculpture',townley:'Colorola5',levy:'005_014',fontaine:'Quel beau sourire',shawcross:'Timepiece, 2013'};
+const HERO={'albert-paley':'12173eb6d887.jpg',ganson:'20170205',potts:'Salient',grayber:'CavityMechanism10.gif',horn:'Pfauenmaschine_Stefan',yoon:'Wings, Kinetic Sculpture',townley:'Colorola5',levy:'005_014',fontaine:'Quel beau sourire',shawcross:'Timepiece, 2013'};
 // quotes come from your own files; add more here
 const QUOTE={potts:['I am looking for the gracefulness that surrounds us, I use the talents I have to try and bring it forth.','Bob Potts, from the bio in your folder']};
 // turns [words](link) in a bio into links
@@ -86,6 +88,9 @@ function tile(i){
   if(i.t) f.append(el('figcaption',{textContent:i.t}));
   f.onclick=()=>open(i.n); f.onkeydown=e=>e.key==='Enter'&&open(i.n); return f;
 }
+// on a phone each chapter shows its stills first and gathers everything that moves at the bottom
+const PHONE=matchMedia('(max-width:800px)').matches, moves=i=>i.k!=='image';
+if(PHONE) ISSUE.forEach(s=>s.items=[...s.items.filter(i=>!moves(i)),...s.items.filter(moves)]);
 ISSUE.forEach(s=>s.items.forEach(i=>{i.n=all.length;i.artist=s.name;all.push(i)}));
 
 const ARTISTS=ISSUE.filter(s=>s.slug!=='studies'&&s.slug!=='loose');
@@ -106,13 +111,19 @@ ISSUE.forEach((s,n)=>{
   else left.append(el('div',{className:'label',textContent:`${s.items.length} pieces`}));
   const grid=el('div',{className:'grid'}), sec=el('article',{id:s.slug},el('div',{className:'opener'},left,fig));
   if(s.bio) sec.append(bio(s.bio));
+  // pieces marked p (see top.json) get their own block above the rest
+  const lead=s.items.some(i=>i.p)&&el('div',{className:'grid'}), more=lead&&el('div',{className:'group label',textContent:'Everything else',hidden:true});
+  if(lead) sec.append(el('div',{className:'group label',textContent:'Forged furniture and fireplace work'}),lead,more);
   sec.append(grid);
+  const clips=PHONE?s.items.filter(moves):[], first=PHONE?s.items.filter(i=>!moves(i)):s.items;
   let shown=0;
   const btn=el('button',{className:'label'});
-  const add=c=>{s.items.slice(shown,shown+c).forEach(i=>grid.append(tile(i)));shown=Math.min(shown+c,s.items.length);
-    btn.textContent=`Show all ${s.items.length}`;btn.hidden=shown>=s.items.length};
-  btn.onclick=()=>add(s.items.length); add(PAGE);
-  sec.append(el('div',{className:'more'},btn)); $('#main').append(sec);
+  const add=c=>{first.slice(shown,shown+c).forEach(i=>{if(lead&&!i.p) more.hidden=false;(i.p?lead:grid).append(tile(i))});shown=Math.min(shown+c,first.length);
+    btn.textContent=`Show all ${first.length}`;btn.hidden=shown>=first.length};
+  btn.onclick=()=>add(first.length); add(PAGE);
+  sec.append(el('div',{className:'more'},btn));
+  if(clips.length) sec.append(el('div',{className:'label clips',textContent:`Videos · ${clips.length}`}),el('div',{className:'grid'},...clips.map(tile)));
+  $('#main').append(sec);
 });
 $('#nav').append(el('button',{className:'label',textContent:'Surprise me',onclick:()=>rand()}),
   el('button',{className:'label',id:'mode',textContent:FULL?'Back to the edit':`Full archive (${TOTAL})`,onclick:swap}));
