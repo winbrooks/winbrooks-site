@@ -24,7 +24,8 @@ blockquote{font-size:clamp(20px,2vw,28px);font-style:italic;line-height:1.35}
 .grid{columns:4 260px;column-gap:18px;padding:40px 4vw}
 .tile{break-inside:avoid;margin-bottom:18px;cursor:zoom-in;position:relative}
 .media{position:relative;background:#ddd8cd}.media>*{height:100%;object-fit:cover}.media video{position:absolute;inset:0}
-.badge{position:absolute;left:8px;bottom:8px;background:#000a;color:#fff;padding:5px 7px;border-radius:6px;line-height:0;pointer-events:none;width:auto!important;height:auto!important}
+.badge{position:absolute;left:6px;bottom:6px;color:#fff;opacity:.75;filter:drop-shadow(0 0 2px #000a);line-height:0;pointer-events:none;width:auto!important;height:auto!important}
+.media video::-webkit-media-controls,.media video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
 figcaption{font-size:14px;padding-top:6px;color:var(--mute)}
 .more{text-align:center;padding:0 0 60px}
 .clips{padding:0 4vw;border-top:1px solid #0002;padding-top:24px}.clips+.grid{padding-top:16px}
@@ -64,15 +65,15 @@ const swap=()=>{history.replaceState(null,'',FULL?location.pathname:'#full');loc
 const hero=s=>s.items.find(i=>HERO[s.slug]&&i.f.includes(HERO[s.slug]))||s.items.filter(i=>i.w&&i.r>1).sort((a,b)=>b.w-a.w)[0]||s.items.find(i=>i.k==='image')||s.items[0];
 const still=i=>i.k==='gif'?i.src:i.thumb;
 
-const FILM='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-label="Film" role="img"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 12h18M3 16h4M17 8h4M17 16h4"/></svg>';
+const FILM='<svg width="9" height="10" viewBox="0 0 9 10" fill="currentColor" aria-label="Video" role="img"><path d="M0 0l9 5-9 5z"/></svg>';
 const onScreen=new IntersectionObserver(es=>es.forEach(({target:b,isIntersecting:on})=>{
-  if(on&&!b.v){ b.v=el('video',{src:url(b.loop),muted:true,loop:true,autoplay:true,playsInline:true}); b.querySelector('img').after(b.v) }
+  if(on&&!b.v){ b.v=el('video',{src:url(b.loop),muted:true,loop:true,autoplay:true,playsInline:true}); b.querySelector('img').after(b.v); const v=b.v; v.play().catch(e=>{ if(e.name==='NotAllowedError') v.remove() }) } // a phone that blocks autoplay keeps the still
   else if(!on&&b.v){ b.v.remove(); b.v=null }
 }));
 function media(i,ratio){
   const box=el('div',{className:'media'}), img=el('img',{loading:'lazy',src:url(still(i)),alt:i.t});
   box.style.aspectRatio=ratio||i.r; box.append(img);
-  if(i.k==='still'||i.k==='loop'){ const b=el('span',{className:'badge',title:i.k==='loop'?'Film loop':'Film still'}); b.innerHTML=FILM; box.append(b) }
+  if(i.k==='loop'){ const b=el('span',{className:'badge',title:'Video'}); b.innerHTML=FILM; box.append(b) }
   if(i.k==='loop'){ box.loop=i.loop; onScreen.observe(box) }
   if(i.k==='video'){
     const badge=el('span',{className:'badge',title:'Film'}); badge.innerHTML=FILM; box.append(badge);
@@ -89,7 +90,7 @@ function tile(i){
   f.onclick=()=>open(i.n); f.onkeydown=e=>e.key==='Enter'&&open(i.n); return f;
 }
 // on a phone each chapter shows its stills first and gathers everything that moves at the bottom
-const PHONE=matchMedia('(max-width:800px)').matches, moves=i=>i.k!=='image';
+const PHONE=matchMedia('(max-width:800px)').matches, moves=i=>i.k!=='image'&&i.k!=='still';
 if(PHONE) ISSUE.forEach(s=>s.items=[...s.items.filter(i=>!moves(i)),...s.items.filter(moves)]);
 ISSUE.forEach(s=>s.items.forEach(i=>{i.n=all.length;i.artist=s.name;all.push(i)}));
 
