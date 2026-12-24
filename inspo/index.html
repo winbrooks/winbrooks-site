@@ -70,7 +70,8 @@ const onScreen=new IntersectionObserver(es=>es.forEach(({target:b,isIntersecting
 function media(i,ratio){
   const box=el('div',{className:'media'}), img=el('img',{loading:'lazy',src:url(still(i)),alt:i.t});
   box.style.aspectRatio=ratio||i.r; box.append(img);
-  if(i.k==='still') box.append(el('span',{className:'badge label',textContent:'Film still'}));
+  if(i.k==='still'||i.k==='loop'){ const b=el('span',{className:'badge',title:i.k==='loop'?'Film loop':'Film still'}); b.innerHTML=FILM; box.append(b) }
+  if(i.k==='loop'){ box.loop=i.loop; onScreen.observe(box) }
   if(i.k==='video'){
     const badge=el('span',{className:'badge',title:'Film'}); badge.innerHTML=FILM; box.append(badge);
     if(i.loop){ box.loop=i.loop; onScreen.observe(box) } // the mechanism plays by itself while the tile is in view
@@ -118,8 +119,8 @@ $('#nav').append(el('button',{className:'label',textContent:'Surprise me',onclic
 
 function open(n,film){
   cur=(n+all.length)%all.length; const i=all[cur];
-  const short=i.loop&&!film, sw=$('#film'); sw.hidden=!i.loop; sw.textContent=film?'Back to loop':'Full film';
-  const m=short?el('video',{src:url(i.loop),muted:true,controls:true,autoplay:true,loop:true,playsInline:true})
+  const short=i.loop&&!film, sw=$('#film'); sw.hidden=!i.loop||i.k!=='video'; sw.textContent=film?'Back to loop':'Full film';
+  const m=short||i.k==='loop'?el('video',{src:url(i.loop),muted:true,controls:true,autoplay:true,loop:true,playsInline:true})
     :i.k==='video'?el('video',{src:url(i.src),poster:url(i.thumb),controls:true,autoplay:true,loop:true}):el('img',{src:url(i.src),alt:i.t});
   $('#stage').replaceChildren(m); $('#cap').textContent=[i.artist,i.t].filter(Boolean).join(' — '); $('#box').classList.add('on'); document.body.style.overflow='hidden';
 }
