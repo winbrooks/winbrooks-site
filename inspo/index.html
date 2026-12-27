@@ -27,6 +27,7 @@ blockquote{font-size:clamp(20px,2vw,28px);font-style:italic;line-height:1.35}
 .badge{position:absolute;left:6px;bottom:6px;color:#fff;opacity:.75;filter:drop-shadow(0 0 2px #000a);line-height:0;pointer-events:none;width:auto!important;height:auto!important}
 .media video::-webkit-media-controls,.media video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
 figcaption{font-size:14px;padding-top:6px;color:var(--mute)}
+figcaption small{display:block;font-size:12px;opacity:.75}
 .more{text-align:center;padding:0 0 60px}
 .clips{padding:0 4vw;border-top:1px solid #0002;padding-top:24px}.clips+.grid{padding-top:16px}
 .group{padding:40px 4vw 0}.group+.grid{padding-top:14px}.grid:empty,.group[hidden]{display:none}
@@ -46,7 +47,7 @@ footer{padding:60px 6vw;color:var(--mute)}
 const $=s=>document.querySelector(s), url=p=>p.split('/').map(encodeURIComponent).join('/');
 const el=(tag,props={},...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n};
 // preferred cover and opening images, matched against file names
-const HERO={'mark-pauline':'Mark Pauline.jpg','albert-paley':'12173eb6d887.jpg',ganson:'20170205',potts:'Salient',grayber:'CavityMechanism10.gif',horn:'Pfauenmaschine_Stefan',yoon:'Wings, Kinetic Sculpture',townley:'Colorola5',levy:'005_014',fontaine:'Quel beau sourire',shawcross:'Timepiece, 2013'};
+const HERO={'chico-macmurtrie':'5f589542de4f.jpg','mark-pauline':'Mark Pauline.jpg','albert-paley':'12173eb6d887.jpg',ganson:'20170205',potts:'Salient',grayber:'CavityMechanism10.gif',horn:'Pfauenmaschine_Stefan',yoon:'Wings, Kinetic Sculpture',townley:'Colorola5',levy:'005_014',fontaine:'Quel beau sourire',shawcross:'Timepiece, 2013'};
 // quotes come from your own files; add more here
 const QUOTE={potts:['I am looking for the gracefulness that surrounds us, I use the talents I have to try and bring it forth.','Bob Potts, from the bio in your folder']};
 // turns [words](link) in a bio into links
@@ -86,7 +87,7 @@ function media(i,ratio){
 }
 function tile(i){
   const f=el('figure',{className:'tile',tabIndex:0},media(i));
-  if(i.t) f.append(el('figcaption',{textContent:i.t}));
+  if(i.t||i.d){ const c=el('figcaption',{textContent:i.t}); if(i.d) c.append(el('small',{textContent:i.d})); f.append(c) }
   f.onclick=()=>open(i.n); f.onkeydown=e=>e.key==='Enter'&&open(i.n); return f;
 }
 // on a phone each chapter shows its stills first and gathers everything that moves at the bottom
@@ -134,7 +135,7 @@ function open(n,film){
   const short=i.loop&&!film, sw=$('#film'); sw.hidden=!i.loop||i.k!=='video'; sw.textContent=film?'Back to loop':'Full film';
   const m=short||i.k==='loop'?el('video',{src:url(i.loop),muted:true,controls:true,autoplay:true,loop:true,playsInline:true})
     :i.k==='video'?el('video',{src:url(i.src),poster:url(i.thumb),controls:true,autoplay:true,loop:true}):el('img',{src:url(i.src),alt:i.t});
-  $('#stage').replaceChildren(m); $('#cap').textContent=[i.artist,i.t].filter(Boolean).join(' — '); $('#box').classList.add('on'); document.body.style.overflow='hidden';
+  $('#stage').replaceChildren(m); $('#cap').textContent=[i.artist,i.t,i.d].filter(Boolean).join(' — '); $('#box').classList.add('on'); document.body.style.overflow='hidden';
 }
 const close=()=>{$('#box').classList.remove('on');$('#stage').replaceChildren();document.body.style.overflow=''};
 const rand=()=>open(Math.floor(Math.random()*all.length));
